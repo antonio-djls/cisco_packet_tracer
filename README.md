@@ -8,7 +8,7 @@ cat /etc/fedora-release
 
 
  - Site para Instalação do Cisco Packet Tracer (.deb)
-     * URL = https://www.netacad.com/resources/lab-downloads?courseLang=en-US
+     * URL = https://www.netacad.com/
 
 
 - O próximo passo é rodar o script (./1.sh) no diretório onde está o pacote do Ubuntu que você instalou.
